@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Key</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <header class="top-bar">
+  <nav class="top-nav">
+    <!-- on apikey.html, replace settings link with a back link -->
+    <a href="/index.html" class="nav-link">Back</a>
+    <button class="login-btn" id="login-btn">Log out</button>
+    </nav>
+    </header>
+  <main class="auth-container">
+    <p class="label">Configuration</p>
+    <h1>Your API key</h1>
+
+    <div class="auth-form">
+      <div class="field">
+        <label for="api-key">API key</label>
+        <input type="password" id="api-key" placeholder="Paste your API key here" autocomplete="off">
+      </div>
+
+      <p class="hint-text" id="hint-text"></p>
+      <p class="error-msg" id="error-msg"></p>
+
+      <button class="submit-btn" id="submit-btn">Save API key</button>
+      <button class="delete-btn" id="delete-btn">Remove API key</button>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+<script src="apikey.js"></script>

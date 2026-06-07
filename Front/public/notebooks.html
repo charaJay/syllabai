@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notebooks</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="notebooks.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <nav class="top-nav">
+      <a href="/apikey.html" class="nav-link">Settings</a>
+      <button class="login-btn" id="login-btn">Log out</button>
+    </nav>
+  </header>
+
+  <main class="notebooks-container">
+    <p class="label">Your workspace</p>
+    <h1>Notebooks</h1>
+
+    <div class="notebook-grid" id="notebook-grid">
+      <!-- notebooks rendered here -->
+    </div>
+  </main>
+
+  <!-- Create / Edit modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+
+      <div class="modal-header">
+        <h2 id="modal-title">New notebook</h2>
+        <button class="modal-close" id="modal-close">&#10005;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="field">
+          <label for="notebook-name">Name</label>
+          <input type="text" id="notebook-name" placeholder="e.g. Strafrecht">
+        </div>
+
+        <div class="field">
+          <label for="notebook-color">Color</label>
+          <div class="color-row">
+            <input type="color" id="notebook-color" value="#4a90d9">
+            <span class="color-preview" id="color-preview"></span>
+          </div>
+        </div>
+
+        <div class="field" id="syllabus-field">
+          <label for="syllabus-input">Syllabus PDF</label>
+          <div class="drop-zone drop-zone-sm" id="modal-drop-zone">
+            <p class="primary-text">Drop PDF here or click to browse</p>
+            <p class="hint">PDF only · max 20 MB</p>
+          </div>
+          <input type="file" id="syllabus-input" accept=".pdf,application/pdf" hidden>
+          <p class="file-selected" id="file-selected"></p>
+        </div>
+
+        <p class="error-msg" id="modal-error"></p>
+
+        <button class="submit-btn" id="modal-submit">Create notebook</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="notebooks.js"></script>
+</body>
+</html>

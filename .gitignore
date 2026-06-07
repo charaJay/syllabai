@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+
+# user data
+data/
+uploads/
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store__pycache__/
+.venv/
+node_modules/

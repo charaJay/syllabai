@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <main class="auth-container">
+    <p class="label">Get started</p>
+    <h1>Create an account</h1>
+
+    <div class="auth-form">
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Choose a username" autocomplete="username">
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Choose a password" autocomplete="new-password">
+      </div>
+
+      <div class="field">
+        <label for="confirm-password">Confirm password</label>
+        <input type="password" id="confirm-password" placeholder="Repeat your password" autocomplete="new-password">
+      </div>
+
+      <p class="error-msg" id="error-msg"></p>
+
+      <button class="submit-btn" id="submit-btn">Create account</button>
+    </div>
+
+    <p class="switch-page">
+      Already have an account? <a href="/login.html">Log in</a>
+    </p>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>
